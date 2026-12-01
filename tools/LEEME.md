@@ -5,3 +5,4 @@ Archivos publicados: linkedin/li-NN.jpg (fotos) y linkedin/li-NN.mp4 (videos). U
 https://raw.githubusercontent.com/avariascuentas/digitalimpad-media/main/linkedin/<archivo>
 - ig_reel_voz.py: Reel de Instagram 1080x1920 (16 s, H.264 + AAC silencioso), fotograma a fotograma. Base para reels IG.
 Instagram: instagram/ig-NN.(jpg|mp4), registro en instagram/LOG.md.
+- ig_reel_citas.py: Reel IG 1080x1920 (17 s) con demo de chat de WhatsApp animada (agente de citas). Uso: python3 tools/ig_reel_citas.py instagram/ig-NN.mp4

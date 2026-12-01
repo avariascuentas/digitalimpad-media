@@ -4,3 +4,4 @@ fecha | formato | agente | rubro | primera línea del caption | permalink
 2026-11-25 | REEL | voz | fisio/kinesio | Tu clínica cerró a las 20:00. El teléfono sigue sonando. 📞 | https://www.instagram.com/reel/DgK7omTM-5o/
 2026-11-27 | CARRUSEL | ventas | inmobiliarias | ¿Tu bot todavía dice "pulsa 1 para comprar"? 🏠 | https://www.instagram.com/p/DgQFBkijVLa/
 2026-11-29 | IMAGEN | general (post de comunidad) | e-commerce/general | ¿Cómo te fue en Black Friday? 🛍️ | https://www.instagram.com/p/DgVORwPjc2G/
+2026-12-01 | REEL | citas/reservas | peluquerías/barberías | Diciembre: todos quieren su corte antes de las fiestas. ✂️ | https://www.instagram.com/reel/DgaYQjDhZoJ/

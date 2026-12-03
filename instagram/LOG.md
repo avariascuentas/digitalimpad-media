@@ -5,3 +5,4 @@ fecha | formato | agente | rubro | primera línea del caption | permalink
 2026-11-27 | CARRUSEL | ventas | inmobiliarias | ¿Tu bot todavía dice "pulsa 1 para comprar"? 🏠 | https://www.instagram.com/p/DgQFBkijVLa/
 2026-11-29 | IMAGEN | general (post de comunidad) | e-commerce/general | ¿Cómo te fue en Black Friday? 🛍️ | https://www.instagram.com/p/DgVORwPjc2G/
 2026-12-01 | REEL | citas/reservas | peluquerías/barberías | Diciembre: todos quieren su corte antes de las fiestas. ✂️ | https://www.instagram.com/reel/DgaYQjDhZoJ/
+2026-12-03 | CARRUSEL | atención al cliente | farmacias | ¿Abren el 24? ¿Tienen stock? ¿Hacen envíos? 💊 | https://www.instagram.com/p/DgfhyQ9jYak/

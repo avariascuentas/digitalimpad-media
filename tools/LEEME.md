@@ -8,3 +8,4 @@ Instagram: instagram/ig-NN.(jpg|mp4), registro en instagram/LOG.md.
 - ig_reel_citas.py: Reel IG 1080x1920 (17 s) con demo de chat de WhatsApp animada (agente de citas). Uso: python3 tools/ig_reel_citas.py instagram/ig-NN.mp4
 - ig_carrusel_farmacia.py: carrusel IG 1080x1350 (6 slides) farmacias + agente de atención, con helper chat(). Uso: python3 tools/ig_carrusel_farmacia.py instagram/ig-NN
 - ig_imagen_medida.py: imagen IG 1080x1350 (estudios profesionales + agente a medida, mockup WhatsApp). Uso: python3 tools/ig_imagen_medida.py instagram/ig-NN.jpg
+- ig_reel_ventas.py: Reel IG 1080x1920 (17 s) demo WhatsApp agente de ventas (gimnasios, Año Nuevo). Uso: python3 tools/ig_reel_ventas.py instagram/ig-NN.mp4 [prefijo_previews]

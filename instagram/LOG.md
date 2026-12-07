@@ -7,3 +7,4 @@ fecha | formato | agente | rubro | primera línea del caption | permalink
 2026-12-01 | REEL | citas/reservas | peluquerías/barberías | Diciembre: todos quieren su corte antes de las fiestas. ✂️ | https://www.instagram.com/reel/DgaYQjDhZoJ/
 2026-12-03 | CARRUSEL | atención al cliente | farmacias | ¿Abren el 24? ¿Tienen stock? ¿Hacen envíos? 💊 | https://www.instagram.com/p/DgfhyQ9jYak/
 2026-12-05 | IMAGEN | a medida | estudios profesionales | "¿Cómo va mi trámite?" 🗂️ | https://www.instagram.com/p/DgkrVPoDNaT/
+2026-12-07 | REEL | ventas | gimnasios | 1 de enero, 00:41. Alguien quiere inscribirse al gym. 🏋️ | https://www.instagram.com/reel/Dgp1NQ5M4-d/
